@@ -1,6 +1,6 @@
 # TrackTool Release notes
 
-# v1.9.2
+# v1.10.0
 
 ### New Features
 - **Track merging** - Load multiple source tracks, choose a track from the list or map, select and append sections, reorder them in a table, and merge them into one continuous track for editing in TrackFile.
@@ -32,10 +32,15 @@
 - String parameters in the FlagFile event editor now use text inputs instead of being incorrectly restricted to integer or number inputs.
 - Event parameters declared as arrays without an `items` definition can now add, edit, and remove scalar values.
 
+# v1.9.XX
+
+<details>
+<summary><i>Click to see all </i></summary>
+
 # v1.9.1
 
-<!-- <details>
-<summary>click to see changelog</summary> -->
+<details>
+<summary>click to see changelog</summary>
 
 
 ### Technical Improvements
@@ -49,14 +54,14 @@
 - Fixed potential loss of existing JSON data when overwriting combined JSON files.
 - Improved cross-platform compatibility for POSIX-based environments.
 
-<!-- </details> -->
+</details>
 
 </br>
 
 # v1.9.0
 
-<!-- <details>
-<summary>click to see changelog</summary> -->
+<details>
+<summary>click to see changelog</summary>
 
 ### New Features
 
@@ -94,7 +99,8 @@
 - Fixed latitude and longitude recovery during JSON creation.
 - General Bug Fixes
 
-<!-- </details> -->
+</details>
+</details>
 
 </br>
 
