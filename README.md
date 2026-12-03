@@ -1,5 +1,37 @@
 # TrackTool Release notes
 
+# v1.9.2
+
+### New Features
+- **Track merging** - Load multiple source tracks, choose a track from the list or map, select and append sections, reorder them in a table, and merge them into one continuous track for editing in TrackFile.
+
+- **PCD viewer** - Load and display binary point clouds on the map. Use a YAML origin or the first track waypoint, filter by elevation or classification, and adjust coloring and vertical alignment. Display Settings uses its own fieldset styling.
+
+- **Track grid** - Show a grid centered on the first waypoint or the map center, with adjustable size, cell spacing or divisions, and rotation.
+
+### Enhancement
+- **FlagFile event reordering** - Drag an event by its index cell to change its position in the table and saved file. The complete event row, including its parameters and DangerZone file, moves together; map data is rebuilt in the new order.
+
+- **Selectable measurement units** - TrackFile, SpeedFile, and Visualize now show speed graphs in mm/s, mph, or km/h; SpeedFile and Visualize heatmap legends follow the same selection. Visualize also shows track length in mm, miles, or km. Millimetres and mm/s display as whole numbers; miles, kilometres, mph, and km/h display to one decimal place.
+
+- **Unit-aware speed editing** - Velocity inputs, SpeedFile overrides, and interactive speed edits accept the selected display unit while track CSV and kinematics JSON speed values remain in mm/s. The selected unit is saved in the app settings.
+
+- **Merge endpoint review** - Yellow start and end markers identify appended sections before and after merging. TrackFile shows their merged waypoint numbers and a smoothness warning; markers remain during edits until each point is marked Reviewed, which removes that review entry and marker without deleting the waypoint.
+
+- D1–D4 Parameter Preservation – Preserve existing D1–D4 values unchanged when writing JSON files, with a warning prompting the user before replacing them.
+
+- **Sharp Turn validation** – TrackFile marks abrupt and hazardious turns on the map with warning and error dialogs that appear when opening a track CSV or after a successful save.
+
+### Added
+- **Clothoid Curve** - Added clothoid curve feature to Track and DangerZones Pages. Create a curve whose curvature changes linearly with its arc length. Makes a smooth transitions between straight paths and circular curves.
+
+### Bug Fixes
+- eventjsonDefinition Updated
+- KinematicsJsonCreator Updated
+- Unwrap consecutive bearings before applying the moving average, then normalize the result back to 0°–360°.
+- String parameters in the FlagFile event editor now use text inputs instead of being incorrectly restricted to integer or number inputs.
+- Event parameters declared as arrays without an `items` definition can now add, edit, and remove scalar values.
+
 # v1.9.1
 
 <!-- <details>
